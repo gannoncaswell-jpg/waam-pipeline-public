@@ -1,0 +1,21 @@
+
+body[data-look="graphite"] {
+  color-scheme: dark;
+  --bg: #161b21; --panel: #1b2229; --panel2: #252e37; --line: #35404c; --field-line: #66788a;
+  --ink: #e8edf2; --dim: #a4b1bd; --accent: #a4c9e9; --weld: #e8be75;
+  --ok: #8ccba8; --bad: #ec9e93;
+}
+
+body[data-look="drafting"] {
+  color-scheme: light;
+  --bg: #efeee8; --panel: #f8f7f2; --panel2: #e8e7e0; --line: #c9ccc6; --field-line: #7c8489;
+  --ink: #283b45; --dim: #50626a; --accent: #2b6480; --weld: #805b22;
+  --ok: #28704d; --bad: #a83d37;
+}
+
+body[data-look="operator"] {
+  color-scheme: dark;
+  --bg: #111e21; --panel: #17272b; --panel2: #203439; --line: #365157; --field-line: #5f8288;
+  --ink: #e3eeeb; --dim: #a4bcb9; --accent: #8ebce0; --weld: #dfc481;
+  --ok: #8bcba5; --bad: #eda093;
+}
