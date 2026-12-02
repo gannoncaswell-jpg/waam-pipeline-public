@@ -2,7 +2,7 @@
 
 Fred is planning and experiment-record software for Wire Arc Additive Manufacturing (WAAM). It runs a browser workbench for slicing, toolpath preview, clearance checks, substrate registration, saved builds, run records, thermal evidence, and Weld Data Log exports.
 
-This repository is a **sanitized source snapshot for review**, prepared on December 1, 2026. It contains the Python package, browser assets, SQL schema migrations, branding, minimal setup documentation, and dependency metadata. It is released under the GNU Affero General Public License, version 3; see [License](#license).
+This repository is a **snapshot**, prepared on December 1, 2026. It contains the Python package, browser assets, SQL schema migrations, branding, minimal setup documentation, and dependency metadata. It is released under the GNU Affero General Public License, version 3; see [License](#license).
 
 ## What is in this snapshot
 
@@ -13,13 +13,13 @@ This repository is a **sanitized source snapshot for review**, prepared on Decem
 
 ## What is excluded
 
-This snapshot omits private project history, internal working documents, tests, vendor manuals, controller dumps, saved experiments, account files, credentials, site calibration files, robot and cell meshes, cell-side services, and the workbench typeface (IBM Plex Sans). It is not a configured lab installation and is not a drop-in update for an existing lab server.
+This snapshot omits private project history, internal working documents, tests, vendor manuals, controller dumps, saved experiments, account files, credentials, site calibration files, robot and cell meshes, cell-side services, and the workbench typeface (IBM Plex Sans), anything that could be conceived as proprietary or intellectual property of another party. It is not a configured installation and is not a drop-in update for an existing server.
 
 This snapshot is **not a standalone runnable demo**. Server startup builds cell display assets from omitted site files, starting with `hardware/cell_models/cell_models.py` and its geometry dependencies. The `--no-cell` flag does not skip that startup requirement, and rendered pages expect the omitted typeface. Building a wheel and importing the package succeed; starting the server or rendering pages without those files does not.
 
 ## Install and setup
 
-Fred requires Python 3.10 or newer. Inside a virtual environment:
+Fred requires Python 3.10 or newer. Inside a virtual environment or on a standalone Linux server capable of running Python 3.10. 3.10 was chosen only because it had the necessary wheels to run the currently available version of pybullet :
 
 ```sh
 pip install -e .
